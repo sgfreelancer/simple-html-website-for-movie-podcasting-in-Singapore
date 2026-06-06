@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singapore Movie Podcast</title>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body{
+        background:#111;
+        color:#fff;
+        line-height:1.6;
+    }
+
+    header{
+        background:url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80') center/cover;
+        height:70vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+    }
+
+    .hero{
+        background:rgba(0,0,0,0.7);
+        padding:30px;
+        border-radius:10px;
+    }
+
+    .hero h1{
+        font-size:3rem;
+        margin-bottom:10px;
+    }
+
+    .hero p{
+        font-size:1.2rem;
+    }
+
+    nav{
+        background:#e50914;
+        padding:15px;
+        text-align:center;
+    }
+
+    nav a{
+        color:#fff;
+        text-decoration:none;
+        margin:0 15px;
+        font-weight:bold;
+    }
+
+    section{
+        padding:60px 10%;
+    }
+
+    .episodes{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:20px;
+    }
+
+    .episode-card{
+        background:#222;
+        padding:20px;
+        border-radius:10px;
+    }
+
+    .episode-card h3{
+        color:#e50914;
+        margin-bottom:10px;
+    }
+
+    .audio-player{
+        width:100%;
+        margin-top:10px;
+    }
+
+    .about{
+        background:#1b1b1b;
+    }
+
+    .subscribe{
+        text-align:center;
+        background:#222;
+    }
+
+    .btn{
+        display:inline-block;
+        background:#e50914;
+        color:#fff;
+        padding:12px 25px;
+        text-decoration:none;
+        border-radius:5px;
+        margin-top:15px;
+    }
+
+    footer{
+        background:#000;
+        text-align:center;
+        padding:20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Singapore Movie Podcast</h1>
+        <p>Weekly Reviews, Movie News & Entertainment Discussions</p>
+    </div>
+</header>
+
+<nav>
+    <a href="#episodes">Episodes</a>
+    <a href="#about">About</a>
+    <a href="#subscribe">Subscribe</a>
+</nav>
+
+<section id="episodes">
+    <h2>Latest Podcast Episodes</h2>
+    <br>
+    <div class="episodes">
+
+        <div class="episode-card">
+            <h3>Episode 01</h3>
+            <p>Top Hollywood Movies of the Year.</p>
+            <audio controls class="audio-player">
+                <source src="podcast1.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="episode-card">
+            <h3>Episode 02</h3>
+            <p>Singapore Cinema Trends & Reviews.</p>
+            <audio controls class="audio-player">
+                <source src="podcast2.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="episode-card">
+            <h3>Episode 03</h3>
+            <p>Upcoming Blockbusters Discussion.</p>
+            <audio controls class="audio-player">
+                <source src="podcast3.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Our Podcast</h2>
+    <br>
+    <p>
+        Singapore Movie Podcast brings movie lovers together with
+        engaging discussions, honest reviews, celebrity updates,
+        streaming recommendations, and insights into the latest
+        films from Hollywood, Asia, and around the world.
+    </p>
+</section>
+
+<section id="subscribe" class="subscribe">
+    <h2>Subscribe & Listen</h2>
+    <br>
+    <p>Stay updated with our latest movie reviews and entertainment news.</p>
+    <a href="#" class="btn">Subscribe Now</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Singapore Movie Podcast. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
